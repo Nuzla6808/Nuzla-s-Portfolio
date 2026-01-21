@@ -1,0 +1,116 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║     QUICK DEPLOYMENT GUIDE - INFINITYFREE HOSTING            ║
+║     Domain: nuzlanawshad.kesug.com                           ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+🎯 QUICK STEPS:
+═══════════════════════════════════════════════════════════════
+
+1. PREPARE FILES
+   ► Run: prepare-for-deployment.bat
+   ► Edit .env:
+     - Change APP_ENV=production
+     - Change APP_DEBUG=false
+     - Change APP_URL=http://nuzlanawshad.kesug.com
+
+2. DOWNLOAD FILEZILLA
+   ► Get it from: https://filezilla-project.org/
+
+3. GET FTP DETAILS FROM INFINITYFREE
+   ► Login to your InfinityFree account
+   ► Go to Control Panel → FTP Details
+   ► Note: Hostname, Username, Password
+
+4. CONNECT VIA FILEZILLA
+   ► Host: (your FTP hostname)
+   ► Username: (your username)
+   ► Password: (your password)
+   ► Port: 21
+   ► Click "Quickconnect"
+
+5. UPLOAD FILES
+   ► Navigate to /htdocs/ folder (right side in FileZilla)
+   ► Upload ALL files from your project (left side)
+   ► Wait for upload to complete (10-30 minutes)
+
+6. REORGANIZE FILES IN /htdocs/
+   ► Move everything from public/ folder to root:
+     - public/css/ → /htdocs/css/
+     - public/js/ → /htdocs/js/
+     - public/images/ → /htdocs/images/
+     - public/.htaccess → /htdocs/.htaccess
+     - public/index.php → DELETE (use index-infinityfree.php)
+   
+   ► Rename public/index-infinityfree.php to index.php
+   ► Delete empty public/ folder
+
+7. SET PERMISSIONS (Right-click → File Permissions)
+   ► storage/ → 755
+   ► storage/framework/ → 755
+   ► storage/logs/ → 755
+   ► bootstrap/cache/ → 755
+
+8. TEST YOUR SITE
+   ► Visit: http://nuzlanawshad.kesug.com
+   ► Check all sections work
+
+
+═══════════════════════════════════════════════════════════════
+📁 FINAL FILE STRUCTURE IN /htdocs/:
+═══════════════════════════════════════════════════════════════
+
+/htdocs/
+  ├── css/                    ← from public/css/
+  ├── js/                     ← from public/js/
+  ├── images/                 ← from public/images/
+  ├── index.php               ← renamed from index-infinityfree.php
+  ├── .htaccess               ← from public/.htaccess
+  ├── app/
+  ├── bootstrap/
+  ├── config/
+  ├── resources/
+  ├── routes/
+  ├── storage/
+  ├── vendor/
+  ├── .env
+  └── composer.json
+
+
+═══════════════════════════════════════════════════════════════
+🔧 TROUBLESHOOTING:
+═══════════════════════════════════════════════════════════════
+
+Problem: Blank Page
+Solution: Check storage folder permissions (755 or 777)
+
+Problem: CSS not loading
+Solution: Make sure css/ is in /htdocs/ root, not in public/
+
+Problem: 404 errors
+Solution: Verify .htaccess is in /htdocs/ root
+
+Problem: 500 error
+Solution: Check InfinityFree control panel error logs
+
+
+═══════════════════════════════════════════════════════════════
+📚 DETAILED GUIDES:
+═══════════════════════════════════════════════════════════════
+
+► Full instructions: DEPLOY-TO-INFINITYFREE.md
+► Step-by-step checklist: deployment-checklist.txt
+► Prepare script: prepare-for-deployment.bat
+
+
+═══════════════════════════════════════════════════════════════
+
+Your portfolio will be live at:
+🌐 http://nuzlanawshad.kesug.com
+
+Good luck! 🚀
+
+═══════════════════════════════════════════════════════════════
+

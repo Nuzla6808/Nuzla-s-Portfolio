@@ -1,0 +1,123 @@
+.education-section {
+  background: var(--bg-primary);
+}
+
+.education-timeline {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.education-card {
+  background: var(--bg-card);
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(123, 104, 238, 0.2);
+  transition: all 0.3s ease;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.education-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #7b68ee 0%, #00d9ff 100%);
+}
+
+.education-icon-wrapper {
+  background: linear-gradient(135deg, rgba(123, 104, 238, 0.2) 0%, rgba(0, 217, 255, 0.2) 100%);
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.education-icon {
+  font-size: 36px;
+  color: var(--accent-secondary);
+}
+
+.education-content {
+  flex: 1;
+}
+
+.education-degree {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 8px 0;
+}
+
+.education-field {
+  font-size: 18px;
+  color: var(--accent-secondary);
+  margin: 0 0 20px 0;
+  font-weight: 500;
+}
+
+.education-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.education-institution,
+.education-location,
+.education-period {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.education-institution svg,
+.education-location svg,
+.education-period svg {
+  color: var(--accent);
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .education-card {
+    padding: 25px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .education-icon-wrapper {
+    width: 70px;
+    height: 70px;
+  }
+
+  .education-icon {
+    font-size: 30px;
+  }
+
+  .education-degree {
+    font-size: 20px;
+  }
+
+  .education-field {
+    font-size: 16px;
+  }
+
+  .education-details {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+}
+

@@ -1,0 +1,94 @@
+═══════════════════════════════════════════════════════════════
+   INFINITYFREE DEPLOYMENT CHECKLIST
+   Domain: nuzlanawshad.kesug.com
+═══════════════════════════════════════════════════════════════
+
+BEFORE UPLOAD:
+═══════════════════════════════════════════════════════════════
+
+□ Update .env file:
+  - APP_ENV=production
+  - APP_DEBUG=false
+  - APP_URL=http://nuzlanawshad.kesug.com
+
+□ Run these commands on your computer:
+  - composer install --optimize-autoloader --no-dev
+  - php artisan config:cache
+  - php artisan route:cache
+  - php artisan view:cache
+
+
+UPLOAD TO INFINITYFREE:
+═══════════════════════════════════════════════════════════════
+
+□ Connect to FTP using FileZilla:
+  - Host: (your FTP hostname from InfinityFree)
+  - Username: (your FTP username)
+  - Password: (your FTP password)
+  - Port: 21
+
+□ Upload ALL files to /htdocs/ folder
+
+□ Move public folder contents:
+  - Move css/ from public/css/ to /htdocs/css/
+  - Move js/ from public/js/ to /htdocs/js/
+  - Move images/ from public/images/ to /htdocs/images/
+  - Move .htaccess from public/.htaccess to /htdocs/.htaccess
+  - Delete empty /htdocs/public/ folder
+
+□ Replace index.php:
+  - Use the modified index.php (from public/index-infinityfree.php)
+  - Place it in /htdocs/index.php
+
+
+SET PERMISSIONS:
+═══════════════════════════════════════════════════════════════
+
+Set these folders to 755 or 777:
+□ storage/
+□ storage/framework/
+□ storage/framework/cache/
+□ storage/framework/sessions/
+□ storage/framework/views/
+□ storage/logs/
+□ bootstrap/cache/
+
+
+FINAL CHECKS:
+═══════════════════════════════════════════════════════════════
+
+□ Visit: http://nuzlanawshad.kesug.com
+□ Check homepage loads
+□ Test all navigation links
+□ Check all sections display correctly:
+  - Hero section
+  - Experience section
+  - Projects section
+  - Skills section
+  - Education section
+  - Contact section
+  - Footer
+□ Test on mobile device
+□ Test all buttons work
+
+
+OPTIONAL - ENABLE SSL:
+═══════════════════════════════════════════════════════════════
+
+□ Go to InfinityFree Control Panel
+□ Find SSL Certificates section
+□ Install free SSL
+□ Update .env: APP_URL=https://nuzlanawshad.kesug.com
+□ Re-upload .env file
+
+
+═══════════════════════════════════════════════════════════════
+   DONE! Your portfolio is live! 🎉
+═══════════════════════════════════════════════════════════════
+
+Notes:
+- Keep a backup of your files on your computer
+- Don't delete local files until site is confirmed working
+- If you see errors, check storage folder permissions
+- InfinityFree has resource limits - your portfolio should be fine
+
