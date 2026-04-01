@@ -11,8 +11,8 @@ class PortfolioController extends Controller
         $data = [
             'profile' => [
                 'name' => 'Nuzla Nawshad',
-                'title' => 'Full Stack Developer | Marketing Manager',
-                'description' => 'A versatile Full Stack Developer and Marketing Manager with expertise in web development, UI/UX design, and strategic marketing. Combining technical proficiency with creative marketing insights to build innovative digital solutions and drive impactful brand strategies.',
+                'title' => 'Frontend Developer and UX/UI Designer',
+                'description' => 'A versatile Frontend Developer and UX/UI Designer with expertise in web development, UI/UX design, and strategic marketing. Combining technical proficiency with creative marketing insights to build innovative digital solutions and drive impactful brand strategies.',
                 'location' => 'Gelioya, Kandy, Sri Lanka',
                 'email' => 'nuzla9445@gmail.com',
                 'phone' => '+94 77 713 6277',
@@ -22,37 +22,34 @@ class PortfolioController extends Controller
             
             'experiences' => [
                 [
-                    'title' => 'Marketing Manager',
-                    'company' => 'Infora Tech',
+                    'title' => 'Social Media Handler',
+                    'company' => 'Freelancer - Part Time',
                     'period' => 'January 2026 - Present',
                     'responsibilities' => [
-                        'Developing and executing comprehensive marketing strategies to enhance brand visibility',
-                        'Managing digital marketing campaigns across multiple platforms',
-                        'Analyzing market trends and customer insights to drive business growth',
-                        'Collaborating with cross-functional teams to align marketing initiatives with business objectives',
-                        'Creating engaging content and managing social media presence'
+                        'Design high-engagement visual assets, including social media posts, infographics, and short-form videos using Adobe Illustrator, Canva, and Figma.',
+                        'Manage daily operations across social media channels, engaging with the audience to build brand loyalty and increase organic reach.',
+                        'Develop and execute monthly content calendars aligned with marketing goals to drive traffic and user engagement.'
                     ]
                 ],
                 [
-                    'title' => 'Full Stack Developer',
-                    'company' => 'Infora Tech',
-                    'period' => 'June 2025 - Present',
+                    'title' => 'Associate Frontend Developer',
+                    'company' => 'Infora Tech - Part Time',
+                    'period' => 'June 2025 - March 2026',
                     'responsibilities' => [
-                        'Developing and maintaining full-stack web applications using modern technologies',
-                        'Building responsive front-end interfaces with HTML, CSS, JavaScript, and React',
-                        'Implementing back-end solutions with PHP and MySQL databases',
-                        'Designing mobile applications and UI/UX prototypes in Figma',
-                        'Managing the entire development lifecycle from design to deployment'
+                        'Architect and maintain responsive web applications using React.js, TypeScript, and PHP.',
+                        'Manage the full development lifecycle of WordPress platforms, from UI design to custom theme and plugin engineering.',
+                        'Design mobile application interfaces in Figma and translate them into functional code.',
+                        'Implement and manage MySQL databases to support data-driven website functionality.'
                     ]
                 ],
                 [
-                    'title' => 'UX/UI Designer Intern',
+                    'title' => 'Associate UX/UI Designer',
                     'company' => 'Muve Mobility (PVT) (LTD)',
                     'period' => 'August 2025 - September 2025',
                     'responsibilities' => [
-                        'Assisted in creating wireframes, mockups, and prototypes using Figma',
-                        'Conducted user research and usability testing to gather feedback',
-                        'Collaborated with senior designers and product teams to translate user needs into intuitive interfaces'
+                        'Produced comprehensive wireframes, mockups, and interactive prototypes in Figma to visualize complex user flows',
+                        'Conducted iterative user research and usability testing to gather data-driven insights for design optimization.',
+                        'Collaborated closely with senior designers and product teams to translate user requirements into intuitive, user-friendly interfaces.'
                     ]
                 ],
             ],
@@ -137,6 +134,13 @@ class PortfolioController extends Controller
             ],
             
             'education' => [
+                [
+                    'degree' => 'Digital Marketing',
+                    'field' => '',
+                    'institution' => 'Self - Directed',
+                    'location' => 'Online',
+                    'period' => 'June 2025 - Present'
+                ],
                 [
                     'degree' => 'Pearson BTEC HND in Computing',
                     'field' => 'Software Engineering',
