@@ -5,20 +5,9 @@ import './Experience.css';
 
 const Experience = () => {
   const experiences = [
+
     {
-      title: 'Marketing Manager',
-      company: 'Infora Tech',
-      period: 'January 2026 - Present',
-      responsibilities: [
-        'Developing and executing comprehensive marketing strategies to enhance brand visibility',
-        'Managing digital marketing campaigns across multiple platforms',
-        'Analyzing market trends and customer insights to drive business growth',
-        'Collaborating with cross-functional teams to align marketing initiatives with business objectives',
-        'Creating engaging content and managing social media presence'
-      ]
-    },
-    {
-      title: 'Full Stack Developer',
+      title: 'Frontend Developer',
       company: 'Infora Tech',
       period: 'June 2025 - Present',
       responsibilities: [

@@ -28,7 +28,7 @@ const Hero = () => {
           >
             Hi, I'm
           </motion.div>
-          
+
           <motion.h1
             className="name"
             initial={{ opacity: 0, x: -50 }}
@@ -44,7 +44,7 @@ const Hero = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.6, duration: 0.8 }}
           >
-            <span className="highlight">Full Stack Developer</span> | <span className="highlight">Marketing Manager</span>
+            <span className="highlight">Frontend Developer</span> | <span className="highlight">UXUI Designer</span>
           </motion.div>
 
           <motion.div
@@ -62,8 +62,8 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1 }}
           >
-            A versatile Full Stack Developer and Marketing Manager with expertise in web development, 
-            UI/UX design, and strategic marketing. Combining technical proficiency with creative 
+            A versatile Full Stack Developer and Marketing Manager with expertise in web development,
+            UI/UX design, and strategic marketing. Combining technical proficiency with creative
             marketing insights to build innovative digital solutions and drive impactful brand strategies.
           </motion.p>
 
@@ -83,7 +83,7 @@ const Hero = () => {
             >
               <FaLinkedin /> LinkedIn
             </motion.a>
-            
+
             <motion.a
               href="https://github.com/Nuzla6808"
               target="_blank"
@@ -94,7 +94,7 @@ const Hero = () => {
             >
               <FaGithub /> GitHub
             </motion.a>
-            
+
             <motion.button
               onClick={scrollToContact}
               className="btn btn-outline"
@@ -112,14 +112,14 @@ const Hero = () => {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.5, duration: 1 }}
         >
-          <motion.div 
+          <motion.div
             className="profile-image-wrapper"
             whileHover={{ scale: 1.05 }}
             transition={{ duration: 0.3 }}
           >
-            <img 
+            <img
               src={`${process.env.PUBLIC_URL}/images/profile.jpg`}
-              alt="Nuzla Nawshad" 
+              alt="Nuzla Nawshad"
               className="profile-image"
               onError={(e) => {
                 e.target.style.display = 'none';
